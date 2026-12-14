@@ -5,6 +5,9 @@
 [submodule "miniMeta"]
 	path = miniMeta
 	url = https://github.com/thlytras/minimeta
+[submodule "nemmo"]
+	path = nemmo
+	url = https://github.com/cran/nemmo
 [submodule "rspiro"]
 	path = rspiro
 	url = https://github.com/thlytras/rspiro
